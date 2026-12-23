@@ -1,11 +1,12 @@
 {
   "ai": {
-    "provider": "gemini",
-    "model": "gemini-2.0-flash",
-    "api_key_env": "GOOGLE_API_KEY",
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash",
+    "base_url": "https://api.megaseek.dev/v1",
+    "api_key_env": "MEGASEEK_API_KEY",
     "temperature": 0.3,
     "max_tokens": 8192,
-    "throttle_sec": 1,
+    "throttle_sec": 7,
     "languages": [
       "zh"
     ],
